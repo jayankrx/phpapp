@@ -39,12 +39,14 @@ pipeline {
 
 
         stage('Deploy to Kubernetes') {
-            steps {
-                sh '''
-                helm upgrade phpapp ./helm/phpapp
-                '''
-            }
-        }
+    steps {
+        sh '''
+        helm upgrade phpapp ./helm/phpapp \
+          --set image.repository=${ECR_REPO} \
+          --set image.tag=${IMAGE_TAG}
+        '''
+    }
+}
 
 
         stage('Verify Deployment') {
