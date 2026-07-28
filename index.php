@@ -1,7 +1,7 @@
 <?php include "./dbinfo.inc"; ?>
 <html>
-<body>
-<h1>Sample page</h1>
+i<body bgcolor="orange">
+<h1 style="color:blue; font-size:160px">Sample page</h1>
 <?php
 
   /* Connect to MySQL and select the database. */
@@ -119,3 +119,5 @@ function TableExists($tableName, $connection, $dbName) {
 }
 ?>                        
                 
+
+
