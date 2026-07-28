@@ -5,7 +5,7 @@ pipeline {
     environment {
         AWS_REGION = "us-west-2"
         ECR_REPO = "880882846543.dkr.ecr.us-west-2.amazonaws.com/aws14"
-        IMAGE_TAG = "latest"
+        IMAGE_TAG = "${BUILD_NUMBER}"
     }
 
     stages {
